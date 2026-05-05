@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una sorpresa para ti</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="regalo-container">
+        <div class="regalo" id="btnAbrir">
+            <div class="tapa"></div>
+            <div class="caja"></div>
+            <p class="instruccion">Tócame...</p>
+        </div>
+        <p class="firma-envia">De parte de Anthony</p>
+    </div>
+
+    <div id="tarjeta-cumple" class="hidden">
+        <div class="card">
+            
+            <div class="decoracion-diseno">
+                <div class="brillo"></div>
+                <span class="emoji-central">🎂</span>
+            </div>
+
+            <h1>¡Feliz Cumpleaños!</h1>
+
+            <div class="mensaje-emotivo">
+                <p id="typewriter"></p> 
+            </div>
+
+            <div class="firma">Con todo mi cariño ✨</div>
+
+            <div class="frase-final">
+                "Lo mejor de la vida no son las cosas, son las personas especiales como tú."
+            </div>
+
+            <button onclick="lanzarMasConfeti()">¡Más magia! 🎉</button>
+        </div>
+    </div>
+
+    <div class="corazones-bg" id="corazones"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
